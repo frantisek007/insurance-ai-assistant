@@ -1,6 +1,6 @@
-# Insurance AI Assistant – On-Premise RAG
+# Insurance AI Assistant – Hybrid RAG – On-Premise Retrieval & Cloud LLM Inference
 
-Production-ready, containerized Retrieval-Augmented Generation (RAG) service for querying multilingual insurance policy documents (`DE` / `EN`) with strict grounding, source citations, and automatic refusal on out-of-scope questions.
+Production-oriented prototype, containerized Retrieval-Augmented Generation (RAG) service for querying multilingual insurance policy documents (`DE` / `EN`) with strict grounding, source citations, and automatic refusal on out-of-scope questions.
 
 ---
 
