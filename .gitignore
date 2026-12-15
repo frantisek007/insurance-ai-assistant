@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.env
+.venv/
+venv/
+benchmark_results.json
+benchmark_results.md
